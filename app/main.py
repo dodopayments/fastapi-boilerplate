@@ -20,4 +20,4 @@ app.include_router(portal.router, prefix="/api/customer-portal", tags=["portal"]
 
 @app.get("/")
 async def read_root(request: Request):
-    return templates.TemplateResponse("index.html", {"request": request, "products": products})
+    return templates.TemplateResponse(request, "index.html", {"products": products})
