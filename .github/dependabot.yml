@@ -5,6 +5,10 @@ updates:
     schedule:
       interval: "weekly"
     groups:
+      pip-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
       dodo:
         patterns:
           - "dodopayments*"
@@ -18,6 +22,10 @@ updates:
     schedule:
       interval: "weekly"
     groups:
+      github-actions-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
       github-actions:
         patterns:
           - "*"
