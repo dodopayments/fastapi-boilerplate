@@ -20,7 +20,7 @@ A minimal FastAPI boilerplate for integrating [Dodo Payments](https://dodopaymen
 
 Before you begin, make sure you have:
 
-- **Python 3.8+** (required for FastAPI and the Dodo Payments SDK)
+- **Python 3.11+** (required for the Dodo Payments SDK)
 - **Dodo Payments account** (to access API and Webhook Keys from dashboard)
 
 ## Quick Start
